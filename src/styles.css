@@ -1,0 +1,19 @@
+:root{--bg:#f7f7fb;--card:#fff;--accent:#3b82f6;--muted:#6b7280}
+*{box-sizing:border-box}
+body{font-family:Inter,Segoe UI,Helvetica,Arial,sans-serif;background:var(--bg);margin:0;padding:24px;display:flex;justify-content:center}
+.app{width:100%;max-width:640px;background:var(--card);padding:24px;border-radius:8px;box-shadow:0 6px 18px rgba(16,24,40,0.08)}
+h1{margin:0 0 12px;font-size:20px}
+.add-form{display:flex;gap:8px;margin-bottom:12px}
+.add-form input{flex:1;padding:10px;border:1px solid #e6e9ef;border-radius:6px}
+.add-form button{padding:10px 12px;background:var(--accent);color:#fff;border:none;border-radius:6px}
+.filters{display:flex;gap:8px;margin-bottom:12px}
+.filters button{background:#f3f4f6;border:1px solid #e6e9ef;padding:6px 10px;border-radius:6px}
+.filters button.active{background:var(--accent);color:#fff}
+.todo-list{list-style:none;padding:0;margin:0}
+.todo-list li{display:flex;align-items:center;justify-content:space-between;padding:8px 0;border-bottom:1px solid #f1f5f9}
+.todo-list li.done .title{text-decoration:line-through;color:var(--muted)}
+.todo-list label{display:flex;align-items:center;gap:8px;flex:1}
+.todo-list input[type=checkbox]{width:18px;height:18px}
+.del{background:transparent;border:none;font-size:20px;line-height:1;color:#ef4444;cursor:pointer}
+.empty{color:var(--muted);padding:12px;text-align:center}
+.meta{margin-top:12px;color:var(--muted);font-size:13px}
